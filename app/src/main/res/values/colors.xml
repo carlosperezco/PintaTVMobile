@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Mismos colores que la pantalla de espera de PC -->
+    <color name="idle_background">#101418</color>
+    <color name="idle_text">#E8EEF2</color>
+    <color name="idle_muted">#9FB3C8</color>
+    <color name="idle_url">#7FD1FF</color>
+    <color name="idle_error">#FF8A80</color>
+    <color name="idle_footer">#5D6D7E</color>
+</resources>

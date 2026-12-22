@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Theme.PintaTV" parent="android:Theme.Material.NoActionBar">
+        <item name="android:windowBackground">@color/idle_background</item>
+        <item name="android:statusBarColor">@color/idle_background</item>
+        <item name="android:navigationBarColor">@color/idle_background</item>
+        <item name="android:colorAccent">@color/idle_url</item>
+    </style>
+
+    <style name="IdleText">
+        <item name="android:layout_width">wrap_content</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:gravity">center</item>
+        <item name="android:textColor">@color/idle_text</item>
+    </style>
+</resources>

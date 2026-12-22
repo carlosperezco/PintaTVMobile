@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name" translatable="false">PintaTV Mobile</string>
+    <string name="default_name">PintaTV (%1$s)</string>
+    <string name="footer">PintaTV Mobile %1$s · DonatellaTech</string>
+
+    <string name="idle_ready">Ready to receive content</string>
+    <string name="idle_hint">From your phone or PC, choose this device as a TV or media player (DLNA).</string>
+    <string name="idle_remote">Remote control:</string>
+    <string name="idle_no_network">No network connected.</string>
+    <string name="idle_loading">Loading…</string>
+    <string name="idle_now_playing">Playing: %1$s</string>
+    <string name="idle_paused">Paused: %1$s</string>
+    <string name="idle_error">The content could not be played.\n%1$s</string>
+
+    <string name="rename_title">Network name</string>
+    <string name="rename_hint">Long-press the name to change it.</string>
+    <string name="rename_hint_tv">Select the name with the remote and press OK to change it.</string>
+
+    <string name="error_port">The network port could not be opened. Check that no other app is using it.</string>
+    <string name="error_unsupported_format">This device cannot decode this content (%1$s). Try it on another device or with a more compatible format (H.264).</string>
+    <string name="error_network">The network could not be started.</string>
+</resources>

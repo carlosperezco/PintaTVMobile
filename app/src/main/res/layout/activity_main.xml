@@ -1,0 +1,113 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#000000">
+
+    <androidx.media3.ui.PlayerView
+        android:id="@+id/player_view"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:visibility="invisible"
+        app:show_buffering="when_playing"
+        app:show_subtitle_button="true"
+        app:use_controller="true" />
+
+    <ImageView
+        android:id="@+id/image_view"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:contentDescription="@null"
+        android:scaleType="fitCenter"
+        android:visibility="gone" />
+
+    <!-- Pantalla de espera -->
+    <ScrollView
+        android:id="@+id/idle"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:background="@color/idle_background"
+        android:fillViewport="true">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:gravity="center"
+            android:orientation="vertical"
+            android:padding="24dp">
+
+            <TextView
+                android:id="@+id/name_text"
+                style="@style/IdleText"
+                android:background="@drawable/focus_frame"
+                android:focusable="true"
+                android:paddingStart="14dp"
+                android:paddingTop="4dp"
+                android:paddingEnd="14dp"
+                android:paddingBottom="4dp"
+                android:textSize="28sp"
+                android:textStyle="bold" />
+
+            <TextView
+                style="@style/IdleText"
+                android:layout_marginTop="10dp"
+                android:text="@string/idle_ready"
+                android:textColor="@color/idle_muted"
+                android:textSize="18sp" />
+
+            <TextView
+                style="@style/IdleText"
+                android:layout_marginTop="8dp"
+                android:text="@string/idle_hint"
+                android:textColor="@color/idle_muted"
+                android:textSize="14sp" />
+
+            <TextView
+                android:id="@+id/now_text"
+                style="@style/IdleText"
+                android:layout_marginTop="16dp"
+                android:textSize="18sp"
+                android:visibility="gone" />
+
+            <TextView
+                android:id="@+id/error_text"
+                style="@style/IdleText"
+                android:layout_marginTop="12dp"
+                android:textColor="@color/idle_error"
+                android:textSize="15sp"
+                android:visibility="gone" />
+
+            <TextView
+                android:id="@+id/url_title"
+                style="@style/IdleText"
+                android:layout_marginTop="20dp"
+                android:textColor="@color/idle_muted"
+                android:textSize="14sp" />
+
+            <TextView
+                android:id="@+id/url_text"
+                style="@style/IdleText"
+                android:layout_marginTop="4dp"
+                android:fontFamily="monospace"
+                android:textColor="@color/idle_url"
+                android:textIsSelectable="true"
+                android:textSize="17sp" />
+
+            <TextView
+                android:id="@+id/rename_hint"
+                style="@style/IdleText"
+                android:layout_marginTop="20dp"
+                android:text="@string/rename_hint"
+                android:textColor="@color/idle_footer"
+                android:textSize="12sp" />
+
+            <TextView
+                android:id="@+id/footer_text"
+                style="@style/IdleText"
+                android:layout_marginTop="4dp"
+                android:textColor="@color/idle_footer"
+                android:textSize="12sp" />
+        </LinearLayout>
+    </ScrollView>
+</FrameLayout>
