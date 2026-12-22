@@ -2,7 +2,7 @@
 
 # PintaTV Mobile
 
-**Trasforma un telefono o un tablet Android in un televisore che riceve video,
+**Trasforma un telefono, un tablet Android o un Fire TV in un televisore che riceve video,
 musica e immagini dalla rete locale.** PintaTV Mobile è un *media renderer* compatibile con
 UPnP AV / DLNA, con telecomando dal browser. Fa parte di [DonatellaTech](https://donatellatech.com/).
 
@@ -28,6 +28,11 @@ UPnP AV / DLNA, con telecomando dal browser. Fa parte di [DonatellaTech](https:/
 L'APK firmato è nella pagina [Releases](https://github.com/carlosperezco/PintaTVMobile/releases/latest)
 (`PintaTVMobile-X.Y.Z-release.apk`). Android 7.0 o successivo. Per installarlo, consenti al browser o
 al gestore di file di *installare app sconosciute* quando Android lo chiede.
+
+**Fire TV** (provato con Fire OS; i modelli con Vega OS non installano APK): installa l'app gratuita
+*Downloader*, consentila in *Impostazioni → La mia Fire TV → Opzioni sviluppatore → Installa app
+sconosciute* e apri in essa il link dell'APK dalla pagina Releases. PintaTV Mobile compare in
+*App e canali*; il nome si cambia selezionandolo con il telecomando e premendo OK.
 
 ## Privacy: il minimo indispensabile
 

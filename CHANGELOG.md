@@ -8,7 +8,7 @@ Formato basado en [Keep a Changelog](https://keepachangelog.com/es-ES/1.1.0/); v
 - El núcleo se toma del submódulo `external/PintaTV` (o de `../PC/core`).
 - Firma de la versión release con `keystore.properties` (fuera de git); APK `PintaTVMobile-X.Y.Z-release.apk`.
 - README en inglés, español e italiano.
-- Preparado para televisores Android (sin probar todavía en un aparato real): aparece en el lanzador de
+- Televisores Android, probado en Fire TV (Fire OS): aparece en el lanzador de
   la TV (banner propio), no exige pantalla táctil y el nombre se cambia con el mando (flechas + OK).
 
 ### 0.0.1 — desarrollo (resumen del trabajo previo)

@@ -84,7 +84,7 @@ Nada más: ni historial, ni lo que se reproduce.
 - Pendiente de probar el aviso de "acceso a la red local" de las versiones nuevas de
   Android: la app apunta a la API 35, que todavía no lo exige.
 
-## Android TV y Fire TV (preparado, sin probar en un aparato real)
+## Android TV y Fire TV (probado en Fire TV con Fire OS)
 - Manifiesto: categoría `LEANBACK_LAUNCHER`, `android:banner="@drawable/tv_banner"` (320×180,
   `drawable-xhdpi`) y `uses-feature` de `touchscreen` y `leanback` con `required="false"`, para que la
   misma app se instale en móviles, tabletas y televisores.
